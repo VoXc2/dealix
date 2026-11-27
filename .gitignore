@@ -1,5 +1,7 @@
 ﻿node_modules
-.env.local
+.env
+.env.*
+!.env.example
 dist
 *.lock
 *.pptd
@@ -10,7 +12,5 @@ scripts/__pycache__/
 *.pyc
 .dealix_allow_external_send
 
-# Allow deliberate planning/execution reports
-!reports/
-!reports/go_live/
+reports/
 
